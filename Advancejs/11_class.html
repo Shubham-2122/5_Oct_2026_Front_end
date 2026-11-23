@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+    <!-- class : collection of data memeber(varibale) and member function(function) 
+          : it's simple blue print object 
+           -->
+
+           <!-- 
+           
+            class Class-name{
+                x = funtion demo(){
+                    data meber
+                }
+                    y = function demo2(){
+                    }
+            }
+
+            let name = new Class-name()
+           
+           
+           -->
+
+    <script>
+
+        class Bank{
+            x = function details(pin,blance){
+                let bankname = "HDFC"
+                let BankIFSC = "HDFC001H"
+                let Bankpin = pin 
+                let BankBalnce = blance
+
+                console.log("BankName : ",bankname)
+                console.log("Bank Code :",BankIFSC)
+                console.log("Bank Pin : ",Bankpin)
+                console.log("Bank balance : ",BankBalnce)
+
+            }
+            y = function deposit(){
+                console.log("Deposit function")
+            }
+        }
+
+        // console.log(Bank)
+        const ketan = new Bank;
+        console.log(ketan)
+        ketan.x(123,6000)
+        ketan.y()
+
+        const user = new Bank
+        user.y()
+        user.y()
+        user.x(234,50000)
+
+    </script>
+
+</body>
+</html>
