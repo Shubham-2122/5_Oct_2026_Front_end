@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+    <script>
+
+        class Xy{
+
+            // 1) with store and with parameter
+            
+            x = function sum(a,b){
+                console.log("Sum : ",a+b)
+            }
+
+            // 2) with store and without parameter
+            y = function sub(){
+                let a = 30,b=10
+                console.log("Sub : ",a-b)
+            }   
+            // 3) without store and with parameter
+
+            mul(a,b){
+                console.log("Mul : ",a*b)
+            }
+
+            // 4) without store and without parameter
+            divi(){
+                let a=20,b=5
+                console.log("divi : ",a/b)
+            }
+
+        }
+
+        const data = new Xy
+        console.log(data)
+
+        data.mul(20,10)
+        data.x(70,60)
+        data.divi()
+        data.y()
+
+    </script>
+
+</body>
+</html>
