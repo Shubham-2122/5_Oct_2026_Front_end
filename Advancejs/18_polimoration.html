@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+    <!-- polimorizatiom : 
+     
+    two method 
+
+    1) method overloading (comiple time) : i have class inside function multiple name are but deffrent is parameter 
+    2) method overrding (runtime) : deffrenet class and function name same : inhritance
+
+    -->
+
+    <script>
+
+        // class OverLoad{
+        //     demo(a){
+        //         console.log("A :",a)
+        //     }
+        //     demo(a,b){
+        //         console.log("Sum :",a+b)
+        //     }
+        //     demo(a,b){
+        //         console.log("Sub : ",a-b)
+        //     }
+        // }
+
+        // const test = new OverLoad
+        // test.demo(20,10)
+
+
+        class A{
+            test(){
+                console.log("A class")
+            }
+        }
+        class B extends A{
+            test(){
+                console.log("B class")
+            }
+        }
+        class C extends B{
+            test(){
+                console.log("C class")
+            }
+        }
+
+
+        const user = [new A,new B,new C]
+
+        console.log(user)
+
+        user.forEach((data)=>{
+            data.test()
+        })
+
+    </script>
+
+</body>
+</html>

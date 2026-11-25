@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+        <!--  ...  -->
+    <script>
+
+        // spread : ... function parameter use
+
+        function test(...demo){
+            let sum = 0 
+            for(let res in demo){
+                sum = sum + demo[res]
+            }
+            return sum
+        }
+
+        console.log("total : ",test(30,50,20,50,45,76,34))
+
+    </script>
+
+</body>
+</html>
