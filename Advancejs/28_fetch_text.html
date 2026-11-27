@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+    <!-- fetch : javascript back-end url  -->
+    <!-- get : All data show
+         post : New data
+         put/patch : update data
+         delet  : delete data 
+    -->
+
+    <!-- fetch("",{
+        method : "" 
+    }).then().then().catch() -->
+
+    <h1 id="h1"></h1>
+
+    <script>
+
+        // console.log(fetch())
+
+        // console.log(fetch("data.txt",{
+        //     method:"GET"
+        // }))
+
+        fetch("data.txt",{
+            method:"GET"
+        })
+        .then((res)=>{
+            // text data string javascript
+            return res.text()
+        })
+        .then((res)=>{
+            console.log(res)
+            document.getElementById("h1").innerHTML = res
+        })
+
+    </script>
+
+</body>
+</html>

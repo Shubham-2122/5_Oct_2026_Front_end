@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+    <!--
+         Promise : it is simple object 
+
+         res(success) and reject(error)
+
+          3 state: 
+          1) pending : data hold 
+          2) fullfield : completed data show 
+          3) rejected : error data network,length 
+
+    -->
+
+    <script>
+
+        let pro = new Promise(function(res,rej){
+            let x = 10 
+            if(x == 11){
+                res("Successfully")
+            }
+            else{
+                rej("rejected data")
+            }
+        })
+
+        console.log(pro)
+
+    </script>
+
+</body>
+</html>

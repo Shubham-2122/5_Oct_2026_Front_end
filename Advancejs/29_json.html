@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+    <!-- json : javscript syntax objet noation
+        Json : lighwight low data 
+        json : formate rest api 
+
+        javascript easy use
+    
+
+        json string data 
+
+        let perosn = `[{
+            "id":"1",
+            "name":"shubham",
+            "course":"front-end"
+        }]`
+
+        let perosn = [{
+            id : "1",
+            name :"shubham",
+            course:"Front-emd"
+        }]
+
+    -->
+
+    <script>
+
+
+        let jsondata = `[
+            {
+                "id":1,
+                "name":"shubham",
+                "course":"front-end"
+            },
+            {
+                "id":2,
+                "name":"ketan",
+                "course":"back-end"
+            },
+            {
+                "id":3,
+                "name":"mitesh",
+                "course":"mern-stack"
+            }
+        ]`
+
+        console.log(jsondata)
+
+        // json data string covert into object/array
+        let data = JSON.parse(jsondata)
+
+        console.log(data)
+
+        for(let test of data){
+            // console.log(test)
+            document.write(`<h2>Id : ${test.id} Name : ${test.name}  Course:${test.course}</h2>`)
+        }
+
+
+        let ob = [
+            {
+                id:1,
+                name:"jigar",
+                course:"finace",
+                age : 26
+            },
+            {
+                id:2,
+                name:"nirav",
+                course:"back-end",
+                age : 24
+            }
+        ]
+
+        console.log(ob)
+
+        let test2 = JSON.stringify(ob)
+        console.log(test2)
+
+    </script>
+
+</body>
+</html>

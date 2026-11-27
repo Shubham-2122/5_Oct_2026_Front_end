@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+
+    <script>
+
+        // call 
+
+        let details = {
+            fullname : function demo(city,state){
+                console.log("Fname : ",this.fname," Lname :",this.lname, " city : ",city," State:",state)
+            }
+        }
+
+        let person = {
+            fname : "Shubham",
+            lname : "jadav"
+        }
+
+        let person1 = { 
+            fname : "ketan",
+            lname : "patel"
+        }
+        
+        // call method as spreated argument/ single arugemnt pass
+
+        details.fullname.call(person,"surat","gujarat")
+
+        // apply method as a array data pass
+        details.fullname.apply(person1,["rajkot","Gujarat"])
+
+
+    </script>
+
+</body>
+</html>
