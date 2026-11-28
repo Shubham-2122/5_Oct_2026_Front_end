@@ -1,0 +1,38 @@
+{
+    "admin": [
+        {
+            "id": 1,
+            "name": "admin",
+            "email": "admin@gmail.com",
+            "pass": "1234"
+        },
+        {
+            "id": 2,
+            "name": "subadmin",
+            "email": "subadmin@gmail.com",
+            "pass": "123456"
+        }
+    ],
+    "users": [
+        {
+            "id": 1,
+            "name": "Shubham",
+            "course": "front-end"
+        },
+        {
+            "id": 2,
+            "name": "nirav",
+            "course": "back-end"
+        },
+        {
+            "id": 3,
+            "name": "mohit",
+            "course": "back-end"
+        },
+        {
+            "id": 4,
+            "name": "ketab",
+            "course": "full-stack"
+        }
+    ]
+}

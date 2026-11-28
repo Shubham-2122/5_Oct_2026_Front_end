@@ -1,0 +1,2 @@
+https://fakestoreapi.com/Users   : table
+https://dummyjson.com/users      : table

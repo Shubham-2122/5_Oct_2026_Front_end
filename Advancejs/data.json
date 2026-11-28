@@ -1,0 +1,23 @@
+[
+    {
+        "id":1,
+        "name":"Shubham",
+        "course":"front-end"
+    },
+    {
+        "id":2,
+        "name":"nirav",
+        "course":"back-end"
+    },
+    {
+        "id":3,
+        "name":"mohit",
+        "course":"back-end"
+    },
+    {
+        "id":4,
+        "name":"ketab",
+        "course":"full-stack"
+    }
+
+]
