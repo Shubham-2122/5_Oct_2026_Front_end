@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu"
+        crossorigin="anonymous"></script>
+</head>
+
+<body>
+
+    <!-- https://dummyjson.com/products
+     https://dummyjson.com/cart -->
+
+    <div class="container">
+        <div class="row" id="test">
+
+        </div>
+    </div>
+
+    <script>
+
+        fetch("https://fakestoreapi.com/products", {
+            method: "GET"
+        })
+            .then((res) => {
+                return res.json()
+            })
+            .then((res) => {
+                console.log(res)
+                for (let data of res) {
+                    console.log(data)
+                    let htmldata = `
+                     <div class="col-md-4">
+                <div class="card" style="width: 18rem;">
+                    <img src=${data.image} class="card-img-top" alt="...">
+                    <div class="card-body">
+                        <h5 class="card-title">${data.title}</h5>
+                         <h5 class="card-title">${data.price} $</h5>
+                        <p class="card-text">${data.description.slice(0,100)}...</p>
+                        <a href="#" class="btn btn-primary">Go somewhere</a>
+                    </div>
+                </div>
+            </div>
+                
+                    `
+                    document.querySelector("#test").innerHTML += htmldata
+                }
+            })
+
+    </script>
+
+</body>
+
+</html>

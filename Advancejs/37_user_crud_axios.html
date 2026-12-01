@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+      <script src="https://cdn.jsdelivr.net/npm/axios@1.20.0/dist/axios.min.js"></script>
+    <script src="https://unpkg.com/axios@1.20.0/dist/axios.min.js"></script>
+</head>
+<body>
+    
+    <script>
+
+        const getuser=async()=>{
+            try {
+                const res = await axios.get("https://6b0e8c609c7de9cee4067581.mockapi.io/users")
+                console.log(res.data)
+            } catch (error) {
+                console.log("API not Found",error)
+            }
+        }
+        // getuser()
+
+
+        const person = {
+            name:"ketan",
+            surname : "patel",
+            email:"ketan@gmail.com",
+            phone:"987765554"
+        }
+
+        const createUser=async()=>{
+            try {
+                const res = await axios.post("https://6b0e8c609c7de9cee4067581.mockapi.io/users",person)
+                console.log(res.data)
+            } catch (error) {
+                console.log("APi data not Found",error)
+            }
+        }
+
+        // createUser()
+    </script>
+</body>
+</html>
