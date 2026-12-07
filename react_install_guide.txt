@@ -1,0 +1,29 @@
+javascript lag 
+
+freamework 
+
+react , vue , next ,arug
+React : Easy way learn 
+            : component base
+	: single page
+   	: react Dom ,vitual Dom	
+	: without refresh page
+
+Aegu : mutlime page 
+	: Real Dom 
+ 	: refres page  
+
+Step : 1 : node install LTS version 
+cmd : node -v 
+cmd : npm -v
+npm : node package manager 
+
+Step : 2:react 
+NPM vs NPX
+
+step 3 : 
+cmd : npx create-reat-app demo 
+
+step 4:
+cmd : cd demo 
+cmd : npm start
