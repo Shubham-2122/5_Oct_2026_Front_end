@@ -27,3 +27,38 @@ cmd : npx create-reat-app demo
 step 4:
 cmd : cd demo 
 cmd : npm start
+
+
+react + vite : application
+step : npm create vite@latest my-react-app
+cmd : my-react-app 
+cmd : npm run dev
+
+
+
+floder sturcture react 
+
+1) node_module : npm install
+2) public : index.html : only one html ,assest : static image
+3) src : index.js , App.js 
+	index.html -> index.js -> App.js : input allow
+	App.js -> index.js -> index.html : output show
+
+4) package-lock.json -> 
+   package.json -> file run karse 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
