@@ -1,8 +1,13 @@
-import React from "react";
+import React from 'react'
+import ClassCompo from './ClassCompo'
+import FuncCompo from './FuncCompo'
 
-function App(){
-  return(
-    <h1>Hello app vite</h1>
+function App() {
+  return (
+    <div>
+      {/* <ClassCompo /> */}
+      <FuncCompo />
+    </div>
   )
 }
 
