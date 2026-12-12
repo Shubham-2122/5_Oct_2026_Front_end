@@ -1,8 +1,10 @@
 import React from "react";
+import MainProps from "./Props/MainProps";
+import MainState from "./State/MainState";
 // import ClassCompo from "./component/ClassCompo";
 // import FuncCompo from "./component/FuncCompo";
 // import Css from "./Css/Css";
-import Hello from "./jsx/Hello";
+// import Hello from "./jsx/Hello";
 
 function App() {
   return (
@@ -17,7 +19,14 @@ function App() {
       {/* <Css /> */}
 
       {/* Jsx  */}
-      <Hello />
+      {/* <Hello /> */}
+
+      {/* Props */}
+      {/* <MainProps /> */}
+
+      {/* state */}
+      <MainState />
+
     </div>
   )
 }
