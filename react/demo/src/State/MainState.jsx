@@ -1,5 +1,7 @@
 import React from 'react'
-import ClassState from './ClassState'
+// import FuncState from './FuncState'
+import FuncObje from './FuncObje'
+// import ClassState from './ClassState'
 
 function MainState() {
   return (
@@ -9,7 +11,9 @@ function MainState() {
         {/* 3) same file use */}
         {/*  type class and function */}
         
-        <ClassState />
+        {/* <ClassState /> */}
+        {/* <FuncState /> */}
+        <FuncObje />
     </div>
   )
 }
