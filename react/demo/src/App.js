@@ -1,6 +1,8 @@
 import React from "react";
-import MainProps from "./Props/MainProps";
-import MainState from "./State/MainState";
+import Formobj from "./formhandling/Formobj";
+// import MainProps from "./Props/MainProps";
+// import MainState from "./State/MainState";
+// import FormData from "./formhandling/FormData";
 // import ClassCompo from "./component/ClassCompo";
 // import FuncCompo from "./component/FuncCompo";
 // import Css from "./Css/Css";
@@ -25,8 +27,12 @@ function App() {
       {/* <MainProps /> */}
 
       {/* state */}
-      <MainState />
+      {/* <MainState /> */}
 
+      {/* form handling */}
+    {/* <FormData /> */}
+
+      <Formobj />
     </div>
   )
 }
