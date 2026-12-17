@@ -1,5 +1,8 @@
 import React from "react";
-import Formobj from "./formhandling/Formobj";
+import UserData from "./Effect/UserData";
+import UserAxios from "./Effect/UserAxios";
+// import Formobj from "./formhandling/Formobj";
+// import DemoEffect from "./Effect/DemoEffect";
 // import MainProps from "./Props/MainProps";
 // import MainState from "./State/MainState";
 // import FormData from "./formhandling/FormData";
@@ -32,7 +35,13 @@ function App() {
       {/* form handling */}
     {/* <FormData /> */}
 
-      <Formobj />
+      {/* <Formobj /> */}
+
+
+        {/* <DemoEffect /> */}
+        {/* <UserData /> */}
+        <UserAxios />
+
     </div>
   )
 }
