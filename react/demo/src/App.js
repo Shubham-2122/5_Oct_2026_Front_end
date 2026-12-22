@@ -1,6 +1,7 @@
 import React from "react";
 import UserData from "./Effect/UserData";
 import UserAxios from "./Effect/UserAxios";
+import MainContext from "./context/MainContext";
 // import Formobj from "./formhandling/Formobj";
 // import DemoEffect from "./Effect/DemoEffect";
 // import MainProps from "./Props/MainProps";
@@ -40,7 +41,8 @@ function App() {
 
         {/* <DemoEffect /> */}
         {/* <UserData /> */}
-        <UserAxios />
+        {/* <UserAxios /> */}
+        <MainContext />
 
     </div>
   )
