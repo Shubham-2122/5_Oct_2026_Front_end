@@ -2,6 +2,9 @@ import React from "react";
 import UserData from "./Effect/UserData";
 import UserAxios from "./Effect/UserAxios";
 import MainContext from "./context/MainContext";
+import Lifecycle from "./Lifecycle/Lifecycle";
+import Refdata from "./Hooks/Refdata";
+import DemoData from "./Hooks/DemoData";
 // import Formobj from "./formhandling/Formobj";
 // import DemoEffect from "./Effect/DemoEffect";
 // import MainProps from "./Props/MainProps";
@@ -42,7 +45,11 @@ function App() {
         {/* <DemoEffect /> */}
         {/* <UserData /> */}
         {/* <UserAxios /> */}
-        <MainContext />
+        {/* <MainContext /> */}
+
+        {/* <Lifecycle /> */}
+        {/* <Refdata /> */}
+        <DemoData />
 
     </div>
   )
