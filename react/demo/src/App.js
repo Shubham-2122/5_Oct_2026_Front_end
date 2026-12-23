@@ -5,6 +5,10 @@ import MainContext from "./context/MainContext";
 import Lifecycle from "./Lifecycle/Lifecycle";
 import Refdata from "./Hooks/Refdata";
 import DemoData from "./Hooks/DemoData";
+import BoostramNavbar from "./Boostrapdata/BoostramNavbar";
+import ReactBoot from "./Boostrapdata/ReactBoot";
+import Footer from "./Boostrapdata/Footer";
+import LoginPage from "./Boostrapdata/LoginPage";
 // import Formobj from "./formhandling/Formobj";
 // import DemoEffect from "./Effect/DemoEffect";
 // import MainProps from "./Props/MainProps";
@@ -49,7 +53,13 @@ function App() {
 
         {/* <Lifecycle /> */}
         {/* <Refdata /> */}
-        <DemoData />
+        {/* <DemoData /> */}
+
+        {/* boostrap framwork */}
+        {/* <BoostramNavbar /> */}
+        <ReactBoot />
+        <LoginPage />
+        <Footer />
 
     </div>
   )
