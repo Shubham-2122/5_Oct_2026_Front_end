@@ -5,6 +5,9 @@ import BColor from './Component/BColor'
 import FonstData from './Component/FonstData'
 import Space from './Component/Space'
 import BorderData from './Component/BorderData'
+import SizeData from './Component/SizeData'
+import Felxdata from './Component/Felxdata'
+import Custom_style from './Component/Custom_style'
 
 function App() {
   return (
@@ -18,7 +21,10 @@ function App() {
       {/* <BColor /> */}
       {/* <FonstData /> */}
       {/* <Space /> */}
-      <BorderData />
+      {/* <BorderData /> */}
+      {/* <SizeData /> */}
+      {/* <Felxdata /> */}
+      <Custom_style />
     </div>
   )
 }
